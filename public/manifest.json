@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "Mesa — organização criativa",
+  "short_name": "Mesa",
+  "description": "Mesa digital infinita para post-its, desenhos e ideias, com música e vídeo por perto.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F6F1E7",
+  "theme_color": "#D9663B",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "/logo192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/logo512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/logo512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

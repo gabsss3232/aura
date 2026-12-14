@@ -5,8 +5,8 @@ import { NavigationContainer, DefaultTheme, DarkTheme } from '@react-navigation/
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
-import { SettingsProvider, useSettings } from './contexts/SettingsContext';
-import { MediaProvider } from './contexts/MediaContext';
+import { SettingsProvider, useSettings } from './contexts/SettingsContext.js';
+import { MediaProvider } from './contexts/MediaContext.js';
 import HomeScreen from './screens/HomeScreen';
 import BoardScreen from './screens/BoardScreen';
 import SettingsScreen from './screens/SettingsScreen';
